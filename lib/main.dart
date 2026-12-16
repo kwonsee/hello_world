@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'home/views/home_page.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -10,15 +12,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      title: 'Hello World',
-      home: Scaffold(
-        body: Center(
-          child: Text(
-            'Hello, World!',
-            style: TextStyle(fontSize: 32),
-          ),
-        ),
-      ),
+      title: 'Home',
+      home: HomePage(),
     );
   }
 }
